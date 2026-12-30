@@ -6,7 +6,7 @@ This page tells the story of a web app I'm improving for a US vacation rental co
 
 ## My role
 
-I took over an existing Angular project, and I lead the work on it. I direct the work and review the results. AI does much of the coding.
+I took over an existing Angular project, and I lead the work on it. I direct the work and review the results.
 
 ## Timeline
 
@@ -25,7 +25,7 @@ I took over an existing Angular project, and I lead the work on it. I direct the
 
 ## Technology
 
-Angular, Node.js, AI-assisted development
+Angular, Node.js
 
 ---
 
